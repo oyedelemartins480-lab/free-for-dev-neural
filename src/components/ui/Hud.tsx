@@ -86,7 +86,7 @@ function CategoryCard({ i }: { i: number }) {
         </div>
       )}
       <div className="cat-actions">
-        <button type="button" className="btn ghost sm" onClick={() => focusCategory(null)}><IBack width={18} height={18} />Back to overview</button>
+        <button type="button" className="btn ghost sm" onClick={() => focusCategory(null)}><IBack width={18} height={18} /><span className="hide-sm">Back to overview</span><span className="show-sm">Overview</span></button>
         <button type="button" className="btn ghost sm" onClick={() => setList(true)}>List view</button>
         <a className="btn ghost sm icon-only" href={githubAnchor(c)} target="_blank" rel="noopener noreferrer" aria-label={`${c.name} on free-for.dev`}><IExternal width={18} height={18} /></a>
       </div>

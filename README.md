@@ -1,5 +1,9 @@
 # Free for Developers — Neural Network of Free Dev Tools
 
+**Live:** https://oyedelemartins480-lab.github.io/free-for-dev-neural/
+
+![The free-for.dev catalogue as a glowing 3D neural network](docs/preview.jpg)
+
 An interactive 3D knowledge graph of the entire [free-for.dev](https://github.com/ripienaar/free-for-dev) catalogue:
 **1,342 free developer tiers across 57 categories**, arranged as a living brain with 7 colour-coded lobes.
 
@@ -11,6 +15,8 @@ An interactive 3D knowledge graph of the entire [free-for.dev](https://github.co
 - **Also listed in:** see the same product across its other categories.
 - **Surprise me:** jump to a random free tier (or a random one within your current filters).
 - **Always fresh:** a weekly GitHub Action rebuilds the data from free-for.dev; the page shows the data date.
+
+![A category in focus with a service's free-tier details open](docs/detail.jpg)
 
 ## Stack
 

@@ -50,7 +50,7 @@ export function CameraRig() {
     // keep the cluster visible beside the side panel / above the bottom sheet
     const worldPerPx = (2 * dist * Math.tan(THREE.MathUtils.degToRad(cam.fov) / 2)) / size.height;
     if (panelOpen && !mobile) c.setFocalOffset((PANEL_W / 2) * worldPerPx, 0, 0, true);
-    else if (panelOpen && mobile) c.setFocalOffset(0, -(size.height * 0.24) * worldPerPx, 0, true);
+    else if (panelOpen && mobile) c.setFocalOffset(0, -(size.height * 0.2) * worldPerPx, 0, true);
     else c.setFocalOffset(0, 0, 0, true);
   }, [focus, selected !== null, resetTick, size.width, size.height, camera]); // eslint-disable-line react-hooks/exhaustive-deps
 

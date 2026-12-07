@@ -245,6 +245,8 @@ a { color: inherit; }
 .credit a { color: var(--muted); text-underline-offset: 3px; }
 .credit a:hover { color: var(--ink); }
 
+@media (max-width: 380px) { .brand-t { display: none; } }
+
 /* ---------- small screens ---------- */
 @media (max-width: 960px) {
   .topbar { grid-template-columns: minmax(0, 1fr) auto; }
@@ -257,6 +259,8 @@ a { color: inherit; }
   .show-sm { display: inline; }
   .actions { gap: 2px; padding: 2px; }
   .search-box { height: 48px; }
+  .brand-name { font-size: 15px; }
+  .icon-btn { width: 42px; height: 42px; }
   .kbd { display: none; }
   .hud { left: 10px; right: 10px; bottom: 38px; width: auto; }
   .legend { width: auto; padding: 8px; }
@@ -268,8 +272,11 @@ a { color: inherit; }
   .cat-card { padding: 14px 14px 10px; }
   .related .chips { flex-wrap: nowrap; overflow-x: auto; max-height: none; padding-bottom: 2px; }
   .related .chip { flex: none; }
-  .cat-actions .btn { flex: 1; }
-  .panel { left: 0; right: 0; top: auto; bottom: 0; width: auto; max-height: 74vh; border-radius: var(--r-xl) var(--r-xl) 0 0; border-bottom: 0; }
+  .cat-actions .btn { flex: 1 1 auto; padding-inline: 12px; }
+  .cat-actions .btn.icon-only { flex: none; }
+  .cat-title { font-size: 18px; }
+  .related { display: none; }
+  .panel { left: 0; right: 0; top: auto; bottom: 0; width: auto; max-height: 62vh; background: color-mix(in oklab, var(--bg) 92%, transparent); border-radius: var(--r-xl) var(--r-xl) 0 0; border-bottom: 0; }
   .panel-inner { padding: 8px 18px calc(12px + env(safe-area-inset-bottom)); }
   .grabber { display: block; width: 40px; height: 5px; border-radius: 99px; background: var(--line-2); margin: 4px auto 10px; flex: none; }
   .panel-top { margin-bottom: 12px; }
