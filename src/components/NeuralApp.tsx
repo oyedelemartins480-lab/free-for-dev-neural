@@ -9,6 +9,7 @@ import { Hud } from './ui/Hud';
 import { ListView } from './ui/ListView';
 import { StackView } from './ui/StackView';
 import { Help, Hint, LabelLayer, Loader, Tooltip } from './ui/Overlays';
+import { Logo } from './ui/Logo';
 import { IDice, IKeys, ILayers, IList, IMoon, IOrbit, IReset, ISun } from './ui/icons';
 
 const Scene = lazy(() => import('./scene/Scene'));
@@ -138,7 +139,7 @@ export default function NeuralApp() {
 
       <header className="topbar">
         <a className="brand" href="#" onClick={(e) => { e.preventDefault(); st().reset(); }} aria-label="Free for Developers: back to overview">
-          <span className="brand-mark" aria-hidden><i /><i /><i /></span>
+          <Logo className="brand-mark" />
           <span className="brand-t">
             <span className="brand-name">free<span className="brand-dot">·</span>for<span className="brand-dot">·</span>dev</span>
             <span className="brand-sub">Neural map of <b className="tnum">{fmt(graph.services.length)}</b> free dev tiers</span>

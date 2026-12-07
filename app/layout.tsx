@@ -18,7 +18,6 @@ export const metadata: Metadata = {
   keywords: ['free for developers', 'free-for.dev', 'free tier', 'developer tools', 'free hosting', 'free API', '3D knowledge graph'],
   openGraph: { title, description, type: 'website', url: site, images: [{ url: 'og.png', width: 1200, height: 630, alt: 'A glowing 3D neural network of free developer tools' }] },
   twitter: { card: 'summary_large_image', title, description, images: ['og.png'] },
-  icons: { icon: 'data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%228%22 fill=%22%2306070c%22/%3E%3Ccircle cx=%229%22 cy=%2216%22 r=%223.5%22 fill=%22%234fd1ff%22/%3E%3Ccircle cx=%2222%22 cy=%229%22 r=%223.5%22 fill=%22%23ff6fd8%22/%3E%3Ccircle cx=%2222%22 cy=%2223%22 r=%223.5%22 fill=%22%23a594ff%22/%3E%3C/svg%3E' },
 };
 export const viewport: Viewport = { width: 'device-width', initialScale: 1, viewportFit: 'cover', themeColor: '#06070c' };
 

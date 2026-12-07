@@ -60,11 +60,10 @@ a { color: inherit; }
 .topbar { position: absolute; top: 16px; left: 16px; right: 16px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 520px) minmax(0, 1fr); gap: 16px; align-items: start; pointer-events: none; z-index: 20; }
 .topbar > * { pointer-events: auto; }
 .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; justify-self: start; padding: 6px 8px 6px 4px; border-radius: var(--r-md); }
-.brand-mark { position: relative; width: 34px; height: 34px; flex: none; }
-.brand-mark i { position: absolute; width: 9px; height: 9px; border-radius: 50%; background: #4fd1ff; box-shadow: 0 0 14px #4fd1ff; animation: pulse 3.2s var(--ease-out) infinite; }
-.brand-mark i:nth-child(1) { left: 2px; top: 13px; }
-.brand-mark i:nth-child(2) { left: 20px; top: 3px; background: #ff6fd8; box-shadow: 0 0 14px #ff6fd8; animation-delay: 0.4s; }
-.brand-mark i:nth-child(3) { left: 21px; top: 22px; background: #a594ff; box-shadow: 0 0 14px #a594ff; animation-delay: 0.8s; }
+.brand-mark { width: 36px; height: 36px; flex: none; overflow: visible; }
+.brand-mark .n { animation: soft-pulse 3.2s var(--ease-out) infinite; transform-box: fill-box; transform-origin: center; }
+.brand-mark .n2 { animation-delay: .4s; } .brand-mark .n3 { animation-delay: .8s; }
+@keyframes soft-pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(0.86); } }
 @keyframes pulse { 0%, 100% { transform: scale(1); opacity: 1; } 50% { transform: scale(0.72); opacity: 0.7; } }
 .brand-t { display: grid; line-height: 1.15; }
 .brand-name { font: 600 17px/1.1 var(--display); letter-spacing: -0.01em; }
@@ -246,6 +245,7 @@ a { color: inherit; }
 .credit a:hover { color: var(--ink); }
 
 @media (max-width: 380px) { .brand-t { display: none; } }
+@media (max-height: 620px) and (min-width: 720px) { .legend { display: none; } .hint { display: none; } }
 
 /* ---------- small screens ---------- */
 @media (max-width: 960px) {
