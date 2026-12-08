@@ -9,7 +9,7 @@ import '../src/styles.css';
 const title = 'Free for Developers — Neural Network of Free Dev Tools';
 const description = 'Explore 1,300+ free developer tiers from free-for.dev as a living 3D neural network. Orbit lobes of related tools, dive into categories and discover hosting, databases, CI, AI APIs and more.';
 
-const site = process.env.SITE_URL || 'https://oyedelemartins480-lab.github.io/free-for-dev-neural/';
+const site = process.env.SITE_URL || 'https://free-for-dev-neural.vercel.app/';
 
 export const metadata: Metadata = {
   metadataBase: new URL(site),

@@ -1,6 +1,6 @@
 # Free for Developers — Neural Network of Free Dev Tools
 
-**Live:** https://oyedelemartins480-lab.github.io/free-for-dev-neural/
+**Live:** https://free-for-dev-neural.vercel.app/
 
 ![The free-for.dev catalogue as a glowing 3D neural network](docs/preview.jpg)
 
@@ -35,13 +35,13 @@ npm run build        # static site in ./out — deploy to Vercel, Netlify or Git
 npm run build:single # optional: the whole app as one self-contained HTML file in ./dist-single
 ```
 
-## Deploy on GitHub Pages (free)
+## Deploy
 
-1. Push this repo to GitHub (branch `main`).
-2. **Settings → Pages → Build and deployment → Source: GitHub Actions.**
-3. The `Deploy to GitHub Pages` workflow builds the static export and publishes it at `https://<username>.github.io/<repo>/`.
+**Vercel (production).** The live site is deployed on [Vercel](https://free-for-dev-neural.vercel.app/): import the repo, keep the Next.js defaults, and every push to `main` redeploys.
 
-Vercel or Netlify also work with zero config (`npm run build`, output folder `out`).
+**GitHub Pages (optional).** The `Deploy to GitHub Pages` workflow can also publish the static export: set **Settings → Pages → Source** to **GitHub Actions**. It reads the Pages settings, so it builds correctly for `https://<username>.github.io/<repo>/` or a custom domain.
+
+Netlify works too (`npm run build`, output folder `out`).
 
 ## Refresh the data
 
