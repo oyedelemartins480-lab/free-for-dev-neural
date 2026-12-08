@@ -24,11 +24,14 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
+      # Reads the Pages settings: gives "/<repo>" on github.io, or "" when a custom domain is set
+      - id: pages
+        uses: actions/configure-pages@v5
       - name: Build static site
         run: npm run build
         env:
-          # project pages live at https://<user>.github.io/<repo>/
-          BASE_PATH: /${{ github.event.repository.name }}
+          BASE_PATH: ${{ steps.pages.outputs.base_path }}
+          SITE_URL: ${{ steps.pages.outputs.base_url }}/
       - run: touch out/.nojekyll
       - uses: actions/upload-pages-artifact@v3
         with:
